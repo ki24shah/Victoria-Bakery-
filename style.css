@@ -1,0 +1,59 @@
+/* style.css*/
+:root {
+    --bg: #ffffff;
+    --text: #333;
+    --brand: #d35400;
+    /*Bakery Orange */
+}
+
+
+
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+    /*smooth transition
+*/
+}
+
+body.dark {
+    --bg: #2c3e50;
+    --text: ecf0f1;
+}
+
+header {
+
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background: #f8f8f8;
+}
+
+product-grid {
+    display: grid;
+    /* Grid requirement*/
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+product-card {
+
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.2s;
+    /* Engagement*/
+
+    text-align: center;
+    /* This centers images,text and buttons */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* This ensures the image stays centered if it's smaller than the card */
+    padding: 20px;
+    border: 1px solid #ddd;
+}
